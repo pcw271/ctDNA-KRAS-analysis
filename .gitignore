@@ -1,0 +1,26 @@
+# Ignore large sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.bam
+*.bam.bai
+*.sam
+
+# Ignore intermediate alignment files
+*.pileup
+*.mpileup
+
+# Ignore MultiQC and FastQC outputs
+qc/
+multiqc/
+fastqc/
+
+# Ignore local environment files
+*.log
+*.tmp
+.DS_Store
+
+# Colab system files
+sample_data/
